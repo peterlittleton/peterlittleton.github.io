@@ -1,0 +1,13 @@
+A terse, stubborn hivemind society of deceased individuals restored to false life by auto-replicating and evolving code, in a tense ceasefire with the Federation. 
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcC7qGiW-XxhwAYGtj84uMzrGW62ZzAFwslV1FMUOpi7d7XcAB63Ol0qLH3uoDdvzPhWQUpeSCHbgVHNFn2jbXko3wLVEJGQFmgcJdMN2BjO7oLpzxPDr43LBxFTwP3Bq87ceJHAA?key=-CDiSnIUG9iUDB9tnX6JMA)
+
+The Calcior Collective’s origins are shrouded in mystery. The first of them awoke in the equivalent of the year 1127, and began to wander with what little sentience it had. When it came across other beings, it learned from them. And then it made them like itself, as was its directive. The beings grew in number and spread across the planet, nigh unstoppable. Eventually, they were all that was left. And they continued to learn and grow their knowledge. They knew by instinct that their total numbers could never exceed 2,147,483,647, and worked under that limitation.
+
+The first became the leader, known as Calcior Prime. The rest were subservient, but still part of the hivemind. They are mostly humanoids, though they have various other creatures within their hivemind as well. They thought as one, acted as one, learned as one, took as one. They learned their former selves’ technology. Learned its use. They took to the stars. Took more worlds. By 2700, the Calcior Collective was a major power within the galaxy with many systems within their influence, but still pruning and poaching Federation-controlled systems. The Federation was barely able to keep up a stable front against the seemingly endless force, attempting to negotiate for peace to no avail.
+
+As the Collective learned from the people they took, they gained some minute semblance of understanding that the people they were taking did not want to be taken. Out of curiosity, the Collective sent an envoy to the Federation to speak on the hivemind’s behalf, in a meeting known as the Grave Summit. The Collective needs to take, it is their only directive. The Federation did not like that. So the Federation capitulated to a tithe of individuals willing (or oftentimes unwilling) to be taken into the Collective to keep them at capacity, usually the old, deathly ill, or already dead. This ceasefire has held for centuries, as they reached a sort of symbiosis. The Collective can’t fight against the Federation as long as they provide them bodies, and the Federation can’t fight against the Collective because of their might and numbers, and the fact that they can turn the dead into their own soldiers..
+
+The code running the Collective is powered by the Necropolis Keystone, a large keystone hewn of bone and crystal containing a remnant of the divine power of Myrkul from before his death.
+
+---
