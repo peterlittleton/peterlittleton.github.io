@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Peter Littleton - Creative Writing Portfolio
-  pageTitleSuffix: "A hub for the creative works I've authored."
+  pageTitle: Peter Littleton's Portfolio
+  pageTitleSuffix: "A hub for my right-brain."
   enableSPA: true
   enablePopovers: true
   analytics:
